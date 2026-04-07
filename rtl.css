@@ -1,0 +1,58 @@
+/* ── RTL OVERRIDES FOR ARABIC VERSION ────────────────────────── */
+html[dir="rtl"] {
+  text-align: right;
+}
+
+/* Typography adjustment for Arabic */
+html[dir="rtl"] body {
+  font-family: 'Cairo', 'Jost', sans-serif;
+}
+html[dir="rtl"] .hero-title, 
+html[dir="rtl"] .section-title, 
+html[dir="rtl"] .inner-title,
+html[dir="rtl"] .cat-name,
+html[dir="rtl"] .p-name,
+html[dir="rtl"] .lux-title {
+  font-family: 'Amiri', 'Cormorant Garamond', serif;
+}
+
+/* Navigation */
+html[dir="rtl"] .cart-badge {
+  right: auto;
+  left: 4px;
+}
+
+/* Hero Stats */
+html[dir="rtl"] .hero-stats {
+  right: auto;
+  left: 4rem;
+}
+
+/* Grids and Flex */
+html[dir="rtl"] .c-remove {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Close Search */
+html[dir="rtl"] .search-close {
+  right: auto;
+  left: 2rem;
+}
+
+/* Product Tag */
+html[dir="rtl"] .p-tag {
+  right: auto;
+  left: 1rem;
+}
+
+/* Testimonial slider icons or arrows */
+html[dir="rtl"] .slider-btn.prev { transform: rotate(180deg); }
+html[dir="rtl"] .slider-btn.next { transform: rotate(180deg); }
+
+/* Forms */
+html[dir="rtl"] .form-group input, 
+html[dir="rtl"] .form-group textarea, 
+html[dir="rtl"] .form-group select {
+  text-align: right;
+}

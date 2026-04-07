@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>لوميير — فساتين زفاف وسهرة فاخرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="inner.css"/>
+  <link rel="stylesheet" href="rtl.css"/>
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index-ar.html" class="nav-logo">
+      <span class="logo-script" style="font-family: 'Great Vibes', cursive;">Lumière</span>
+      <span class="logo-sub">أزياء راقية</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index-ar.html" class="nav-link active">الرئيسية</a></li>
+      <li><a href="collections-ar.html" class="nav-link">المجموعات</a></li>
+      <li><a href="about-ar.html" class="nav-link">المشغل</a></li>
+      <li><a href="contact-ar.html" class="nav-link">اتصل بنا</a></li>
+      <li><a href="index.html" class="nav-link" style="color:var(--gold)">EN</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart-ar.html" class="nav-action-btn" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-gradient"></div>
+  </div>
+  <div class="hero-media">
+    <img src="./imgs/3.jpg" alt="Luxury Wedding Dress" class="hero-img" id="heroImg"/>
+    <div class="hero-color-fallback"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-line"></span>
+      <span class="eyebrow-text">مجموعة كوتور 2025</span>
+      <span class="eyebrow-line"></span>
+    </div>
+    <h1 class="hero-title">
+      <span class="title-line">حيث تصبح</span>
+      <span class="title-line title-italic" style="font-family:'Amiri'">الأحلام</span>
+      <span class="title-line">حقيقة</span>
+    </h1>
+    <p class="hero-sub">فساتين مصممة ببراعة للمرأة التي لا ترضى إلا بالاستثنائي. كل قطعة هي شهادة على الأناقة الخالدة.</p>
+    <div class="hero-cta-group">
+      <a href="collections-ar.html" class="btn-primary">استكشف المجموعة</a>
+      <a href="about-ar.html" class="btn-ghost">مشغلنا</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section reveal-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">اختيار المحرر</div>
+      <h2 class="section-title">الفساتين الأكثر شعبية</h2>
+      <p class="section-sub">قطع منتقاة بعناية أسرت القلوب حول العالم</p>
+    </div>
+    <div class="products-grid" id="featuredProducts">
+      <!-- Dynamically added via JS -->
+    </div>
+  </div>
+</section>
+
+<!-- LUXURY BANNER -->
+<section class="luxury-banner reveal-section">
+  <div class="luxury-bg">
+    <img src="./imgs/17.jpg" alt="Luxury Bridal"/>
+    <div class="luxury-overlay"></div>
+  </div>
+  <div class="luxury-content">
+    <div class="lux-badge">خدمة مخصصة</div>
+    <h2 class="lux-title">حلمك، <br/><em>إبداعنا</em></h2>
+    <p class="lux-text">كل فستان يبدأ بمحادثة. حرفيونا الماهرون يترجمون رؤيتك إلى تحفة فنية قابلة للارتداء.</p>
+    <a href="contact-ar.html" class="btn-light">احجز استشارة</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="padding: 2rem; text-align: center; background: var(--ivory); border-top: 1px solid rgba(201,169,110,0.2); font-family: 'Cairo', sans-serif;">
+  © 2025 لوميير للأزياء الراقية. جميع الحقوق محفوظة.
+</footer>
+
+<script src="main-ar.js"></script>
+</body>
+</html>

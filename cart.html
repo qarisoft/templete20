@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Bag — Lumière Bridal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=Great+Vibes&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="inner.css"/>
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-script" style="color:var(--charcoal)">Lumière</span>
+        <span class="logo-sub" style="color:var(--gold-dark)">BRIDAL COUTURE</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" style="color:var(--charcoal)">Home</a></li>
+        <li><a href="collections.html" class="nav-link" style="color:var(--charcoal)">Collections</a></li>
+        <li><a href="about.html" class="nav-link" style="color:var(--charcoal)">Atelier</a></li>
+        <li><a href="contact.html" class="nav-link" style="color:var(--charcoal)">Contact</a></li>
+        <li><a href="cart-ar.html" class="nav-link" style="color:var(--gold)">AR</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-action-btn" aria-label="Cart" style="color:var(--charcoal)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INNER HERO -->
+  <section class="inner-hero" style="padding-bottom: 2rem;">
+    <h1 class="inner-title">Your Bag</h1>
+  </section>
+
+  <!-- CART SECTION -->
+  <div class="cart-wrap">
+    <div class="cart-items" id="cartItems">
+      <!-- Rendered by main.js -->
+    </div>
+    <div class="cart-summary">
+      <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 1.5rem;">Order Summary</h3>
+      <div class="summary-row">
+        <span>Delivery</span>
+        <span>Complimentary</span>
+      </div>
+      <div class="summary-row">
+        <span>Taxes</span>
+        <span>Calculated at checkout</span>
+      </div>
+      <div class="summary-total">
+        <span>Total</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="btn-primary checkout-btn" onclick="alert('Proceeding to secure checkout...')">Checkout securely</button>
+    </div>
+  </div>
+
+  <!-- FOOTER MINIMAL -->
+  <footer style="padding: 2rem; text-align: center; border-top: 1px solid rgba(201,169,110,0.2); font-size: 0.8rem; color: rgba(0,0,0,0.5);">
+    © 2025 Lumière Bridal Couture. All rights reserved.
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

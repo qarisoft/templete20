@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collections — Lumière Bridal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=Great+Vibes&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="inner.css"/>
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-script" style="color:var(--charcoal)">Lumière</span>
+        <span class="logo-sub" style="color:var(--gold-dark)">BRIDAL COUTURE</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" style="color:var(--charcoal)">Home</a></li>
+        <li><a href="collections.html" class="nav-link active" style="color:var(--charcoal)">Collections</a></li>
+        <li><a href="about.html" class="nav-link" style="color:var(--charcoal)">Atelier</a></li>
+        <li><a href="contact.html" class="nav-link" style="color:var(--charcoal)">Contact</a></li>
+        <li><a href="collections-ar.html" class="nav-link" style="color:var(--gold)">AR</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-action-btn" aria-label="Cart" style="color:var(--charcoal)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INNER HERO -->
+  <section class="inner-hero">
+    <h1 class="inner-title" id="collectionsTitle">Our Collections</h1>
+    <p class="inner-sub">Explore our full range of masterfully crafted gowns, designed to make you feel extraordinary.</p>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section class="products-section reveal-section" style="padding-top:4rem;">
+    <div class="container">
+      <div class="products-grid" id="collectionsGrid">
+        <!-- Rendered by main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER MINIMAL -->
+  <footer style="padding: 2rem; text-align: center; border-top: 1px solid rgba(201,169,110,0.2); font-size: 0.8rem; color: rgba(0,0,0,0.5);">
+    © 2025 Lumière Bridal Couture. All rights reserved.
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

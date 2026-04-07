@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lumière — Luxury Fashion & Couture Dresses</title>
+  <meta name="description" content="Discover the world's most exquisite luxury and evening dresses at Lumière. Bespoke couture gowns crafted with love."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=Great+Vibes&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="inner.css"/>
+</head>
+<body>
+
+<!-- ─── CURSOR GLOW ─────────────────────────────────────────── -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ─── LOADER ──────────────────────────────────────────────── -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-content">
+    <div class="loader-logo">Lumière</div>
+    <div class="loader-line"><span></span></div>
+    <div class="loader-text">Curating Elegance…</div>
+  </div>
+</div>
+
+<!-- ─── NAVIGATION ───────────────────────────────────────────── -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-script">Lumière</span>
+      <span class="logo-sub">COUTURE</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="collections.html" class="nav-link">Collections</a></li>
+      <li><a href="collections.html?cat=runway" class="nav-link">Runway</a></li>
+      <li><a href="collections.html?cat=evening" class="nav-link">Evening</a></li>
+      <li><a href="about.html" class="nav-link">Atelier</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+      <li><a href="index-ar.html" class="nav-link" style="color:var(--gold)">AR</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-action-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="cart.html" class="nav-action-btn" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── SEARCH OVERLAY ───────────────────────────────────────── -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="search-close" id="searchClose">✕</button>
+  <div class="search-content">
+    <p class="search-hint">What are you looking for?</p>
+    <div class="search-input-wrap">
+      <input type="text" class="search-input" placeholder="Silk dress, Evening gown…" id="searchInput"/>
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="search-tags">
+      <span class="stag">Runway</span>
+      <span class="stag">Couture</span>
+      <span class="stag">Ball Gown</span>
+      <span class="stag">Evening</span>
+      <span class="stag">Midnight Black</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── HERO ─────────────────────────────────────────────────── -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-gradient"></div>
+  </div>
+  <div class="hero-media">
+    <!-- <img src="./imgs/2.jpg" alt="Luxury Runway Dress" class="hero-img" id="heroImg" onerror="this.style.display='none'"/> -->
+    <div class="hero-color-fallback"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-line"></span>
+      <span class="eyebrow-text">2025 Couture Collection</span>
+      <span class="eyebrow-line"></span>
+    </div>
+    <h1 class="hero-title">
+      <span class="title-line">Where Dreams</span>
+      <span class="title-line title-italic">Become</span>
+      <span class="title-line">Reality</span>
+    </h1>
+    <p class="hero-sub">Exquisitely crafted gowns for the woman who deserves nothing less than extraordinary. Each piece a testament to timeless elegance.</p>
+    <div class="hero-cta-group">
+      <a href="collections.html" class="btn-primary">Explore Collection</a>
+      <a href="about.html" class="btn-ghost">Our Atelier</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"><span></span></div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <span class="stat-num" data-target="2000">0</span><span>+</span>
+      <span class="stat-label">Designs</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <span class="stat-num" data-target="15">0</span><span>+</span>
+      <span class="stat-label">Years</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <span class="stat-num" data-target="98">0</span><span>%</span>
+      <span class="stat-label">Satisfaction</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── MARQUEE BANNER ───────────────────────────────────────── -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-content">
+      <span>Bridal Couture</span><span class="m-dot">◆</span>
+      <span>Evening Wear</span><span class="m-dot">◆</span>
+      <span>Bespoke Gowns</span><span class="m-dot">◆</span>
+      <span>Made to Measure</span><span class="m-dot">◆</span>
+      <span>Luxury Fabrics</span><span class="m-dot">◆</span>
+      <span>Handcrafted Details</span><span class="m-dot">◆</span>
+      <span>Timeless Elegance</span><span class="m-dot">◆</span>
+      <span>Bridal Couture</span><span class="m-dot">◆</span>
+      <span>Evening Wear</span><span class="m-dot">◆</span>
+      <span>Bespoke Gowns</span><span class="m-dot">◆</span>
+      <span>Made to Measure</span><span class="m-dot">◆</span>
+      <span>Luxury Fabrics</span><span class="m-dot">◆</span>
+      <span>Handcrafted Details</span><span class="m-dot">◆</span>
+      <span>Timeless Elegance</span><span class="m-dot">◆</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── FEATURED CATEGORIES ──────────────────────────────────── -->
+<section class="categories-section reveal-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Our World</div>
+      <h2 class="section-title">Curated Collections</h2>
+      <p class="section-sub">From the sacred aisle to the glamorous gala — find your perfect gown</p>
+    </div>
+    <div class="categories-grid">
+      <div class="cat-card cat-large reveal-item" data-href="collections.html?cat=wedding">
+        <div class="cat-img-wrap">
+          <img src="./imgs/3.jpg" alt="Bridal Collection" onerror="this.parentElement.style.background='linear-gradient(135deg,#f8f0ea,#e8d5c4)'"/>
+          <div class="cat-overlay"></div>
+        </div>
+        <div class="cat-content">
+          <span class="cat-tag">Signature Series</span>
+          <h3 class="cat-name">Bridal</h3>
+          <p class="cat-desc">Sacred gowns for your most precious day</p>
+          <a href="collections.html?cat=wedding" class="cat-link">Explore →</a>
+        </div>
+      </div>
+      <div class="cat-card reveal-item" data-href="collections.html?cat=evening">
+        <div class="cat-img-wrap">
+          <img src="./imgs/4.jpg" alt="Evening Collection" onerror="this.parentElement.style.background='linear-gradient(135deg,#2d1b4e,#4a2c7a)'"/>
+          <div class="cat-overlay"></div>
+        </div>
+        <div class="cat-content">
+          <span class="cat-tag">Glamour Series</span>
+          <h3 class="cat-name">Evening</h3>
+          <p class="cat-desc">Turn every entrance into a moment</p>
+          <a href="collections.html?cat=evening" class="cat-link">Explore →</a>
+        </div>
+      </div>
+      <div class="cat-card reveal-item" data-href="collections.html?cat=ball">
+        <div class="cat-img-wrap">
+          <img src="./imgs/8.jpg" alt="Ball Gown Collection" onerror="this.parentElement.style.background='linear-gradient(135deg,#c9a96e,#a0784a)'"/>
+          <div class="cat-overlay"></div>
+        </div>
+        <div class="cat-content">
+          <span class="cat-tag">Royal Series</span>
+          <h3 class="cat-name">Ball Gowns</h3>
+          <p class="cat-desc">Magnificent volume and timeless grace</p>
+          <a href="collections.html?cat=ball" class="cat-link">Explore →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FEATURED PRODUCTS ─────────────────────────────────────── -->
+<section class="products-section reveal-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Editor's Choice</div>
+      <h2 class="section-title">Most Beloved Gowns</h2>
+      <p class="section-sub">Hand-selected pieces that have captured hearts worldwide</p>
+    </div>
+    <div class="products-grid" id="featuredProducts">
+      <!-- Dynamically added via JS -->
+    </div>
+    <div class="products-cta">
+      <a href="collections.html" class="btn-primary">View All Designs</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── LUXURY BANNER ─────────────────────────────────────────── -->
+<section class="luxury-banner reveal-section">
+  <div class="luxury-bg">
+    <img src="./imgs/17.jpg" alt="Luxury Bridal" onerror="this.style.display='none'"/>
+    <div class="luxury-overlay"></div>
+  </div>
+  <div class="luxury-content">
+    <div class="lux-badge">Bespoke Service</div>
+    <h2 class="lux-title">Your Dream, <br/><em>Our Craft</em></h2>
+    <p class="lux-text">Every gown begins as a conversation. Our master artisans translate your vision into a wearable masterpiece, stitch by stitch, dream by dream.</p>
+    <div class="lux-features">
+      <div class="lux-feat"><span class="feat-icon">✦</span> Custom Measurements</div>
+      <div class="lux-feat"><span class="feat-icon">✦</span> Premium Fabrics</div>
+      <div class="lux-feat"><span class="feat-icon">✦</span> Handcrafted Details</div>
+      <div class="lux-feat"><span class="feat-icon">✦</span> Personal Stylist</div>
+    </div>
+    <a href="contact.html" class="btn-light">Book a Consultation</a>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ──────────────────────────────────────────── -->
+<section class="testimonials-section reveal-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Love Stories</div>
+      <h2 class="section-title">Brides Who Glowed</h2>
+    </div>
+    <div class="testimonials-slider" id="testimonialsSlider">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="t-quote">❝</div>
+          <p class="t-text">The moment I put on my Lumière gown I burst into tears. Every single detail was perfect — the lace, the fit, the way it moved. I felt like a goddess.</p>
+          <div class="t-author">
+            <div class="t-avatar">S</div>
+            <div>
+              <div class="t-name">Sofia Amelie</div>
+              <div class="t-role">Bride, Paris 2024</div>
+            </div>
+            <div class="t-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-quote">❝</div>
+          <p class="t-text">I wore the Celestine ball gown to the charity gala and completely stopped the room. I've never felt more beautiful or more confident in my entire life.</p>
+          <div class="t-author">
+            <div class="t-avatar">I</div>
+            <div>
+              <div class="t-name">Isabella Chen</div>
+              <div class="t-role">Client, New York 2024</div>
+            </div>
+            <div class="t-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-quote">❝</div>
+          <p class="t-text">From the first appointment to the final fitting, the team made me feel like royalty. My dress was beyond anything I imagined. Worth every single penny.</p>
+          <div class="t-author">
+            <div class="t-avatar">M</div>
+            <div>
+              <div class="t-name">Margaux Delacroix</div>
+              <div class="t-role">Bride, Milan 2024</div>
+            </div>
+            <div class="t-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-quote">❝</div>
+          <p class="t-text">I ordered the Rose Blush Mermaid gown for my reception and it fit like a second skin. My guests couldn't stop complimenting the craftsmanship. Truly extraordinary.</p>
+          <div class="t-author">
+            <div class="t-avatar">A</div>
+            <div>
+              <div class="t-name">Amara Osei</div>
+              <div class="t-role">Bride, London 2024</div>
+            </div>
+            <div class="t-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn prev" id="testimonialPrev" aria-label="Previous">‹</button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn next" id="testimonialNext" aria-label="Next">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── INSTAGRAM / GALLERY ───────────────────────────────────── -->
+<section class="gallery-section reveal-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Real Brides</div>
+      <h2 class="section-title">As Seen On</h2>
+      <p class="section-sub">Follow us @lumiere.bridal for daily doses of enchantment</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal-item" style="--i:0">
+        <img src="./imgs/12.jpg" alt="Gallery 1" onerror="this.closest('.gallery-item').style.background='linear-gradient(135deg,#f8f0ea,#dcc9b5)'"/>
+        <div class="gallery-hover"><span>♡</span></div>
+      </div>
+      <div class="gallery-item reveal-item" style="--i:1">
+        <img src="./imgs/13.jpg" alt="Gallery 2" onerror="this.closest('.gallery-item').style.background='linear-gradient(135deg,#f0ebe3,#d6c4a8)'"/>
+        <div class="gallery-hover"><span>♡</span></div>
+      </div>
+      <div class="gallery-item reveal-item" style="--i:2">
+        <img src="./imgs/14.jpg" alt="Gallery 3" onerror="this.closest('.gallery-item').style.background='linear-gradient(135deg,#3d1654,#6b2fa0)'"/>
+        <div class="gallery-hover"><span>♡</span></div>
+      </div>
+      <div class="gallery-item reveal-item" style="--i:3">
+        <img src="./imgs/15.jpg" alt="Gallery 4" onerror="this.closest('.gallery-item').style.background='linear-gradient(135deg,#c9a96e,#8a6535)'"/>
+        <div class="gallery-hover"><span>♡</span></div>
+      </div>
+      <div class="gallery-item reveal-item" style="--i:4">
+        <img src="./imgs/16.jpg" alt="Gallery 5" onerror="this.closest('.gallery-item').style.background='linear-gradient(135deg,#1a1a2e,#16213e)'"/>
+        <div class="gallery-hover"><span>♡</span></div>
+      </div>
+      <div class="gallery-item reveal-item" style="--i:5">
+        <img src="./imgs/17.jpg" alt="Gallery 6" onerror="this.closest('.gallery-item').style.background='linear-gradient(135deg,#1a3a6b,#2e5faa)'"/>
+        <div class="gallery-hover"><span>♡</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NEWSLETTER ────────────────────────────────────────────── -->
+<section class="newsletter-section reveal-section">
+  <div class="newsletter-inner">
+    <div class="nl-deco">✦</div>
+    <h2 class="nl-title">Join the <em>Inner Circle</em></h2>
+    <p class="nl-sub">Be the first to receive exclusive collection launches, private styling events, and bespoke invitations.</p>
+    <form class="nl-form" id="nlForm">
+      <input type="email" class="nl-input" placeholder="Your email address" required/>
+      <button type="submit" class="nl-btn">Subscribe</button>
+    </form>
+    <p class="nl-fine">By subscribing you agree to receive curated communications. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<!-- ─── FOOTER ───────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-script">Lumière</span>
+        <span class="logo-sub">BRIDAL COUTURE</span>
+      </div>
+      <p class="footer-tagline">Crafting dreams into reality since 2009. Each gown a love letter to the woman who wears it.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Pinterest">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-links-grid">
+      <div class="footer-col">
+        <h4 class="footer-col-title">Collections</h4>
+        <ul>
+          <li><a href="collections.html?cat=wedding">Wedding Gowns</a></li>
+          <li><a href="collections.html?cat=evening">Evening Dresses</a></li>
+          <li><a href="collections.html?cat=ball">Ball Gowns</a></li>
+          <li><a href="collections.html?cat=cocktail">Cocktail Dresses</a></li>
+          <li><a href="collections.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Services</h4>
+        <ul>
+          <li><a href="contact.html">Bridal Consultations</a></li>
+          <li><a href="contact.html">Custom Orders</a></li>
+          <li><a href="#">Alterations</a></li>
+          <li><a href="#">Styling Services</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="about.html">The Atelier</a></li>
+          <li><a href="#">Press & Media</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Contact</h4>
+        <ul class="footer-contact">
+          <li>📍 12 Rue de la Paix, Paris</li>
+          <li>📞 +33 1 23 45 67 89</li>
+          <li>✉️ hello@lumiere.com</li>
+          <li>🕐 Mon–Sat: 10am – 7pm</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Lumière Bridal Couture. All rights reserved.</p>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Shipping Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
