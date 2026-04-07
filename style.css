@@ -742,6 +742,7 @@ body:hover .cursor-glow { opacity: 1; }
 .reveal-section {
   padding: var(--space-xl) 0;
 }
+
 .reveal-item {
   opacity: 0;
   transform: translateY(30px);
