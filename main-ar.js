@@ -4,13 +4,27 @@
 
 const LumiereAppAR = {
   products: [
-    { id: 'p1', name: 'فستان حرير', cat: 'runway', price: 1500, img: './imgs/10.jpg', tag: 'الأكثر مبيعاً' },
-    { id: 'p2', name: 'بريق منتصف الليل', cat: 'evening', price: 2800, img: './imgs/11.jpg', tag: 'جديد' },
-    { id: 'p3', name: 'النعمة الملكية', cat: 'couture', price: 6200, img: './imgs/12.jpg' },
-    { id: 'p4', name: 'المخمل الساحر', cat: 'evening', price: 3100, img: './imgs/13.jpg', tag: 'إصدار محدود' },
-    { id: 'p5', name: 'شلال عاجي', cat: 'runway', price: 5800, img: './imgs/14.jpg' },
-    { id: 'p6', name: 'حلم آزور', cat: 'evening', price: 3400, img: './imgs/15.jpg' },
-    { id: 'p7', name: 'سيمفونية وردية', cat: 'couture', price: 4100, img: './imgs/16.jpg' }
+    { id: 'p1', name: 'فستان حرير منزلق', cat: 'wedding', price: 1500, img: './imgs/19.jpg', tag: 'الأكثر مبيعاً' },
+    { id: 'p2', name: 'بريق منتصف الليل', cat: 'evening', price: 2800, img: './imgs/20.jpg', tag: 'جديد' },
+    { id: 'p3', name: 'النعمة الملكية', cat: 'ball', price: 6200, img: './imgs/22.jpg' },
+    { id: 'p4', name: 'مخمل سبج', cat: 'evening', price: 3100, img: './imgs/23.jpg', tag: 'محدود' },
+    { id: 'p5', name: 'شلال عاجي', cat: 'wedding', price: 5800, img: './imgs/24.jpg' },
+    { id: 'p6', name: 'حلم أزرق', cat: 'evening', price: 3400, img: './imgs/25.jpg' },
+    { id: 'p7', name: 'سيمفونية وردية', cat: 'ball', price: 4100, img: './imgs/26.jpg' },
+    { id: 'p8', name: 'فستان الساعة الذهبية', cat: 'evening', price: 3800, img: './imgs/27.jpg' },
+    { id: 'p9', name: 'تول أثيري', cat: 'wedding', price: 4500, img: './imgs/28.jpg' },
+    { id: 'p10', name: 'شغف قرمزي', cat: 'evening', price: 2900, img: './imgs/29.jpg' },
+    { id: 'p11', name: 'صورة ظلية كلاسيكية', cat: 'ball', price: 7100, img: './imgs/30.jpg' },
+    { id: 'p12', name: 'جوهر اللؤلؤ', cat: 'wedding', price: 3200, img: './imgs/31.jpg' },
+    { id: 'p13', name: 'ضباب اللافندر', cat: 'evening', price: 2600, img: './imgs/32.jpg' },
+    { id: 'p14', name: 'مشد مُذهب', cat: 'ball', price: 5400, img: './imgs/33.jpg' },
+    { id: 'p15', name: 'بريق الشفق', cat: 'evening', price: 2100, img: './imgs/34.webp' },
+    { id: 'p16', name: 'تقطير الماس', cat: 'wedding', price: 8900, img: './imgs/35.webp' },
+    { id: 'p17', name: 'دانتيل مسحور', cat: 'ball', price: 6700, img: './imgs/36.jpg' },
+    { id: 'p18', name: 'ملهمة حديثة', cat: 'wedding', price: 4200, img: './imgs/38.webp' },
+    { id: 'p19', name: 'سحر الكلاسيكية', cat: 'evening', price: 3700, img: './imgs/39.jpg' },
+    { id: 'p20', name: 'كرة سماوية', cat: 'ball', price: 5100, img: './imgs/40.jpg' },
+    { id: 'p21', name: 'حلم فاخر', cat: 'ball', price: 9200, img: './imgs/120.jpg' }
   ],
 
   cart: JSON.parse(localStorage.getItem('lumiere_cart')) || [],

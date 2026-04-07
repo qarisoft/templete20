@@ -5,13 +5,27 @@
 const LumiereApp = {
   // Mock Database
   products: [
-    { id: 'p1', name: 'Silk Slip Dress', cat: 'runway', price: 1500, img: './imgs/10.jpg', tag: 'Bestseller' },
-    { id: 'p2', name: 'Midnight Sparkle', cat: 'evening', price: 2800, img: './imgs/11.jpg', tag: 'New' },
-    { id: 'p3', name: 'Royal Grace', cat: 'couture', price: 6200, img: './imgs/12.jpg' },
-    { id: 'p4', name: 'Obsidian Velvet', cat: 'evening', price: 3100, img: './imgs/13.jpg', tag: 'Limited' },
-    { id: 'p5', name: 'Ivory Cascade', cat: 'runway', price: 5800, img: './imgs/14.jpg' },
-    { id: 'p6', name: 'Azure Dream', cat: 'evening', price: 3400, img: './imgs/15.jpg' },
-    { id: 'p7', name: 'Rose Symphony', cat: 'couture', price: 4100, img: './imgs/16.jpg' }
+    { id: 'p1', name: 'Silk Slip Dress', cat: 'wedding', price: 1500, img: './imgs/19.jpg', tag: 'Bestseller' },
+    { id: 'p2', name: 'Midnight Sparkle', cat: 'evening', price: 2800, img: './imgs/20.jpg', tag: 'New' },
+    { id: 'p3', name: 'Royal Grace', cat: 'ball', price: 6200, img: './imgs/22.jpg' },
+    { id: 'p4', name: 'Obsidian Velvet', cat: 'evening', price: 3100, img: './imgs/23.jpg', tag: 'Limited' },
+    { id: 'p5', name: 'Ivory Cascade', cat: 'wedding', price: 5800, img: './imgs/24.jpg' },
+    { id: 'p6', name: 'Azure Dream', cat: 'evening', price: 3400, img: './imgs/25.jpg' },
+    { id: 'p7', name: 'Rose Symphony', cat: 'ball', price: 4100, img: './imgs/26.jpg' },
+    { id: 'p8', name: 'Golden Hour Gown', cat: 'evening', price: 3800, img: './imgs/27.jpg' },
+    { id: 'p9', name: 'Ethereal Tulle', cat: 'wedding', price: 4500, img: './imgs/28.jpg' },
+    { id: 'p10', name: 'Crimson Passion', cat: 'evening', price: 2900, img: './imgs/29.jpg' },
+    { id: 'p11', name: 'Classic Silhouette', cat: 'ball', price: 7100, img: './imgs/30.jpg' },
+    { id: 'p12', name: 'Pearl Essence', cat: 'wedding', price: 3200, img: './imgs/31.jpg' },
+    { id: 'p13', name: 'Lavender Mist', cat: 'evening', price: 2600, img: './imgs/32.jpg' },
+    { id: 'p14', name: 'Gilded Corset', cat: 'ball', price: 5400, img: './imgs/33.jpg' },
+    { id: 'p15', name: 'Twilight Sparkle', cat: 'evening', price: 2100, img: './imgs/34.webp' },
+    { id: 'p16', name: 'Diamond Drip', cat: 'wedding', price: 8900, img: './imgs/35.webp' },
+    { id: 'p17', name: 'Enchanted Lace', cat: 'ball', price: 6700, img: './imgs/36.jpg' },
+    { id: 'p18', name: 'Modern Muse', cat: 'wedding', price: 4200, img: './imgs/38.webp' },
+    { id: 'p19', name: 'Vintage Glamour', cat: 'evening', price: 3700, img: './imgs/39.jpg' },
+    { id: 'p20', name: 'Celestial Sphere', cat: 'ball', price: 5100, img: './imgs/40.jpg' },
+    { id: 'p21', name: 'Opulent Dream', cat: 'ball', price: 9200, img: './imgs/120.jpg' }
   ],
 
   cart: JSON.parse(localStorage.getItem('lumiere_cart')) || [],
